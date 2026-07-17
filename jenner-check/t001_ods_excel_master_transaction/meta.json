@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ods_excel_master_transaction",
+  "source_file": "utl-r-open-closed-excel-workbook-an-update-master-sheet-using-transaction-sheet.sas",
+  "source_blob_sha": "b4794fec62ed53de92dfb74a88ffb0fce29a5a28",
+  "source_commit": "ca0429a55d6b8e53db34021de2291097dc2e07b3",
+  "notes": "Pure-SAS section of the script (lines ~121-163): builds the transaction and master DATA steps exactly as authored, then writes them to a two-sheet Excel workbook via ODS EXCEL / PROC PRINT noobs, matching the author's own 'master'/'transaction' sheet naming. Only edit was redirecting the hardcoded d:/xls/sheets.xlsx path to a relative sheets.xlsx so the workbook writes inside the run sandbox."
+}

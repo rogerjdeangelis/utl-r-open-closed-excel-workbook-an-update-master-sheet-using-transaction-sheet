@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sqldf_dinner_merge",
+  "source_file": "utl-r-open-closed-excel-workbook-an-update-master-sheet-using-transaction-sheet.sas",
+  "source_blob_sha": "b4794fec62ed53de92dfb74a88ffb0fce29a5a28",
+  "source_commit": "ca0429a55d6b8e53db34021de2291097dc2e07b3",
+  "notes": "Reuses the script's transaction/master DATA steps verbatim, then substitutes a native PROC SQL left join for the R block's library(openxlsx) + sqldf('select dinner from trans') + writeData() sequence, since that block calls out to an external R library and a hardcoded source(\"c:/oto/fn_tosas9x.R\") that aren't portable off the author's machine. The PROC SQL performs the same day-keyed dinner-column merge into master that the R/sqldf call performs."
+}
