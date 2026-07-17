@@ -1,0 +1,11 @@
+
+day  breakfast  lunch  dinner
+---  ---------  -----  ------
+Mon         13     17      23
+Tue         18     12      27
+Wed         11     17      28
+Thu         10     17      22
+Fri         17     17      21
+Sat         14     11      27
+Sun         11     13      20
+

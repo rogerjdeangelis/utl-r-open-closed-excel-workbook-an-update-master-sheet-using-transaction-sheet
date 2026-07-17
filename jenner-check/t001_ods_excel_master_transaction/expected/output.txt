@@ -1,0 +1,21 @@
+
+DAY  BREAKFAST  LUNCH
+---  ---------  -----
+Mon         13     17
+Tue         18     12
+Wed         11     17
+Thu         10     17
+Fri         17     17
+Sat         14     11
+Sun         11     13
+
+DAY  DINNER
+---  ------
+Mon      23
+Tue      27
+Wed      28
+Thu      22
+Fri      21
+Sat      27
+Sun      20
+

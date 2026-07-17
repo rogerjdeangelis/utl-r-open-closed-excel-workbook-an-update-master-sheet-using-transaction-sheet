@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T00:45:00Z",
+  "_captured_run_id": "r_899d998a318e4fdf8ca671ed5458bb67",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote transaction (7 rows, 2 columns).",
+    "NOTE: Wrote master (7 rows, 3 columns).",
+    "NOTE: Table master_updated created.",
+    "NOTE: PROC PRINT completed: 7 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
